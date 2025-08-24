@@ -1,0 +1,66 @@
+name: farm_application
+description: A comprehensive livestock management application for Thai farmers and officials.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  # State Management
+  provider: ^6.1.1
+    
+  # Google Sheets
+  gsheets: ^0.5.0
+    
+  # HTTP & API (อัปเกรดตามที่แนะนำ)
+  http: ^1.5.0
+    
+  # Local Storage
+  shared_preferences: ^2.2.2
+  sqflite: ^2.3.0
+  path: ^1.8.3
+    
+  # Location & Maps
+  geolocator: ^10.1.0
+  permission_handler: ^11.0.1
+    
+  # UI & Media
+  image_picker: ^1.0.4
+  cached_network_image: ^3.3.0
+    
+  # Utilities
+  intl: ^0.18.1
+  crypto: ^3.0.3
+    
+  # Charts & Visualization
+  fl_chart: ^0.64.0
+    
+  # Notifications
+  flutter_local_notifications: ^16.1.0
+    
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+    
+  assets:
+    - assets/images/
+    - assets/credentials/
+    - assets/credentials/service_account.json
+    
+  fonts:
+    - family: Sarabun
+      fonts:
+        - asset: assets/fonts/Sarabun-Regular.ttf
+        - asset: assets/fonts/Sarabun-Bold.ttf
+          weight: 700
